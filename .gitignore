@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# next.js
+.next/
+out/
+
+# env files
+.env
+.env*
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+*.log
+analysis_output.json
+gsd/
+frontend/eslint-report.txt
+frontend/lint.txt
+frontend/lint_output.txt
+frontend/eslint.json

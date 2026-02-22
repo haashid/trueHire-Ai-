@@ -1,0 +1,60 @@
+#truehire-ext-overlay {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 250px;
+    background: rgba(10, 10, 10, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+    color: #fff;
+    padding: 16px;
+    font-family: -apple-system, system-ui, sans-serif;
+    z-index: 9999999;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    transition: opacity 0.3s ease;
+}
+
+#th-header {
+    font-size: 14px;
+    font-weight: 600;
+    color: #3b82f6;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 8px;
+}
+
+#th-body {
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#th-body div {
+    display: flex;
+    justify-content: space-between;
+}
+
+#th-score {
+    font-weight: bold;
+}
+
+#th-risk {
+    font-weight: bold;
+}
+
+#th-followup {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    color: #a3a3a3;
+    display: flex;
+    flex-direction: column !important;
+    gap: 4px !important;
+}
+
+#th-question {
+    color: #fff;
+    font-weight: normal;
+}

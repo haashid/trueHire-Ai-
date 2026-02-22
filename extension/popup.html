@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TrueHire Engine Interface</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">✦</div>
+            <h1>TrueHire Interface</h1>
+        </header>
+
+        <main>
+            <div class="status-box">
+                <span class="indicator" id="status-indicator"></span>
+                <span id="status-text">Disconnected</span>
+            </div>
+
+            <p class="description">Live AI intelligence bridge. Connects browser context directly to the TrueHire backend.</p>
+
+            <button id="btn-start" class="btn">Start Capture/Session</button>
+            <button id="btn-stop" class="btn hidden">Stop Capture</button>
+
+            <div id="metrics-panel" class="hidden">
+                <div class="metric">
+                    <span>Depth Score</span>
+                    <span id="score-val">-</span>
+                </div>
+                <div class="metric">
+                    <span>Bluff Risk</span>
+                    <span id="bluff-val" class="pill">-</span>
+                </div>
+            </div>
+            
+        </main>
+
+        <footer>
+            <a href="http://localhost:3000" target="_blank">Open TrueHire Web</a>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
